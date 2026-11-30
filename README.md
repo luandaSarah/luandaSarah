@@ -11,20 +11,29 @@
   ### About me: 
    - I'm based in France.
     
-   - I'm currently studying web development
+   - I'm currently studying Systems and Network Administration 
      
    - I like contributing to innovative and creative projects
      
-   - Fun fact: I'm also an artist who likes drawing cool characteres
     
 <td >
 
 ### Technologies i'm using and i'm learning:
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nextjs,vuejs,php,symfony,mysql,mongodb,git,github,linux,docker,vscode,figma&theme=light&perline=8" />
-  </a>
+  <!-- Systems & Virtualization -->
+  <img src="https://shields.io" alt="Linux" />
+  <img src="https://shields.io" alt="Debian" />
+  <img src="https://shields.io" alt="Windows Server" />
+  <img src="https://shields.io" alt="Active Directory" />
+  <img src="https://shields.io" alt="VirtualBox" />
+  <br/>
+  <!-- Networking, Scripting & ITSM -->
+  <img src="https://shields.io" alt="Cisco Packet Tracer" />
+  <img src="https://shields.io" alt="GLPI" />
+  <img src="https://shields.io" alt="PowerShell" />
+  <img src="https://shields.io" alt="Bash" />
+  <img src="https://shields.io" alt="Git" />
 </p>
 
 
