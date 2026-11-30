@@ -20,7 +20,7 @@
 
 ### Technologies i'm using and i'm learning:
 
-<p align="center">
+<p>
   <!-- Systems & Virtualization -->
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
